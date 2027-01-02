@@ -177,7 +177,7 @@ def test_parse_operations_earbud_connected_when_one_bud_answered() -> None:
     assert api.parse_operations(ops).connection.connected is True
 
 
-def test_parse_operations_top_level_is_connected_takes_priority() -> None:
+def test_parse_operations_uses_top_level_is_connected() -> None:
     ops = [
         {
             "oprnType": "CHECK_CONNECTION",
